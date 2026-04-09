@@ -1,0 +1,11 @@
+[
+  {
+    "name": "execute_command",
+    "args": {
+      "command": "echo -e \"n\\nn\" | pnpm create vite react-todo-app --template react-ts",
+      "workingDirectory": "/Users/shaoyuqi/Desktop/study/ai-agent-study/02-mini-cursor"
+    },
+    "type": "tool_call",
+    "id": "call_3IJEHBUgY0KDwXqURrU7HylF"
+  }
+]
